@@ -10,12 +10,12 @@
 
 <p align="center">
   <a href="https://vrclearn.github.io/FaceHub/"><img src="assets/buttons/ja-JP/vpm.svg" alt="VPM でインストール"></a>
-  <a href="https://github.com/VRCLearn/FaceHub/releases/latest"><img src="assets/buttons/ja-JP/download.svg" alt=".unitypackage をダウンロード"></a>
+  <a href="https://github.com/VRCLearn/FaceHub/releases"><img src="assets/buttons/ja-JP/download.svg" alt=".unitypackage をダウンロード"></a>
   <a href="#install-via-git"><img src="assets/buttons/ja-JP/upm.svg" alt="Git でインストール"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/VRCLearn/FaceHub/releases/latest"><img src="https://img.shields.io/github/v/release/VRCLearn/FaceHub?label=version&amp;color=0062a0" alt="FaceHub version"></a> &nbsp; · &nbsp; Unity 2022.3+ &nbsp; · &nbsp; FaceHub → Expression Manager
+  <a href="https://github.com/VRCLearn/FaceHub/releases"><img src="https://img.shields.io/github/v/release/VRCLearn/FaceHub?include_prereleases&amp;label=version&amp;color=0062a0" alt="FaceHub version"></a> &nbsp; · &nbsp; Unity 2022.3+ &nbsp; · &nbsp; FaceHub → Expression Manager
 </p>
 
 <p align="center">

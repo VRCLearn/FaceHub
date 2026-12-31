@@ -33,6 +33,15 @@
     "githubRepos": [
         "VRCLearn/FaceHub"
     ],
+    "vpmRepos": [
+        {
+            "url": "https://vpm.nadena.dev/vpm.json",
+            "packages": [
+                "nadena.dev.ndmf",
+                "nadena.dev.modular-avatar"
+            ]
+        }
+    ],
     "infoLink": {
         "url": "https://github.com/VRCLearn/FaceHub",
         "text": "Source and documentation"

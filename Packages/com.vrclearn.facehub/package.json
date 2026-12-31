@@ -1,7 +1,7 @@
 {
     "name": "com.vrclearn.facehub",
     "displayName": "FaceHub",
-    "version": "0.1.0",
+    "version": "0.1.0-alpha.1",
     "unity": "2022.3",
     "description": "Non-destructive facial sculpting, expression authoring, gesture management and native face tracking integration for VRChat avatars via NDMF.",
     "author": {

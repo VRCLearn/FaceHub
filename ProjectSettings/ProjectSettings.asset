@@ -799,14 +799,16 @@ PlayerSettings:
     Standalone: 3
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: FaceHub
+  metroPackageName: com.vrclearn.facehub
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: FaceHub
+  metroApplicationDescription: Non-destructive facial sculpting, expression authoring,
+    gesture management and native face tracking integration for VRChat avatars via
+    NDMF.
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
