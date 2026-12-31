@@ -26,6 +26,9 @@
             "description": "NDMF 기반 VRChat 아바타용 비파괴 얼굴 커스터마이징, 표정 제작, 제스처 관리 및 네이티브 페이셜 트래킹 연동 도구."
         }
     },
+    "bannerUrl": "website/banner.png",
+    "bannerDarkUrl": "website/banner-dark.png",
+    "faviconUrl": "website/favicon.png",
     "theme": {
         "color": "#6CB6FF",
         "variant": "vibrant"
