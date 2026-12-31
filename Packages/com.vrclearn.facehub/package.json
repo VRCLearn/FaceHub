@@ -1,0 +1,48 @@
+{
+    "name": "com.vrclearn.facehub",
+    "displayName": "FaceHub",
+    "version": "0.1.0",
+    "unity": "2022.3",
+    "description": "Non-destructive facial sculpting, expression authoring, gesture management and native face tracking integration for VRChat avatars via NDMF.",
+    "author": {
+        "name": "VRCLearn",
+        "email": "vpm@vrclearn.com",
+        "url": "https://github.com/VRCLearn"
+    },
+    "license": "MIT OR Apache-2.0",
+    "keywords": [
+        "vrchat",
+        "avatar",
+        "ndmf",
+        "expression",
+        "blendshape",
+        "face-tracking"
+    ],
+    "vpmDependencies": {
+        "com.vrchat.avatars": ">=3.10.6 <3.11.0",
+        "nadena.dev.ndmf": ">=1.15.4 <2.0.0-a",
+        "nadena.dev.modular-avatar": ">=1.20.2 <2.0.0-a"
+    },
+    "localizations": {
+        "en-US": {
+            "displayName": "FaceHub",
+            "description": "Non-destructive facial sculpting, expression authoring, gesture management and native face tracking integration for VRChat avatars via NDMF."
+        },
+        "zh-CN": {
+            "displayName": "FaceHub",
+            "description": "面向 VRChat Avatar 的非破坏式 NDMF 捏脸、表情制作、手势管理与原生面捕集成工具。"
+        },
+        "zh-TW": {
+            "displayName": "FaceHub",
+            "description": "面向 VRChat Avatar 的非破壞式 NDMF 捏臉、表情製作、手勢管理與原生面捕整合工具。"
+        },
+        "ja-JP": {
+            "displayName": "FaceHub",
+            "description": "NDMF ベースの VRChat アバター向け非破壊フェイシャル編集・表情作成・ジェスチャー管理・ネイティブフェイストラッキング連携ツール。"
+        },
+        "ko-KR": {
+            "displayName": "FaceHub",
+            "description": "NDMF 기반 VRChat 아바타용 비파괴 얼굴 커스터마이징, 표정 제작, 제스처 관리 및 네이티브 페이셜 트래킹 연동 도구."
+        }
+    }
+}
