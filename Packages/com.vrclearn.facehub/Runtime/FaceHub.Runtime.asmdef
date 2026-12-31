@@ -1,0 +1,8 @@
+{
+    "name": "FaceHub.Runtime",
+    "rootNamespace": "FaceHub",
+    "references": [
+        "VRC.SDKBase",
+        "nadena.dev.ndmf.runtime"
+    ]
+}
