@@ -30,8 +30,8 @@
     "bannerDarkUrl": "website/banner-dark.png",
     "faviconUrl": "website/favicon.png",
     "theme": {
-        "color": "#6CB6FF",
-        "variant": "vibrant"
+        "color": "#8EE2BE",
+        "variant": "tonal-spot"
     },
     "githubRepos": [
         "VRCLearn/FaceHub"
