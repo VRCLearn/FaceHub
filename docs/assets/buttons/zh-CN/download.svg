@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="194" height="48" viewBox="0 0 194 48" lang="zh-CN">
   <title>下载 .unitypackage</title>
   <style>
-    rect { fill:#d8e2ff;  }
-    path { stroke:#394664 }
-    text { fill:#394664 }
+    rect { fill:#cfe9da;  }
+    path { stroke:#354b41 }
+    text { fill:#354b41 }
     @media (prefers-color-scheme: dark) {
-      rect { fill:#394664;  }
-      path { stroke:#d8e2ff }
-      text { fill:#d8e2ff }
+      rect { fill:#354b41;  }
+      path { stroke:#cfe9da }
+      text { fill:#cfe9da }
     }
   </style>
   <rect x="2" y="4" width="190" height="40" rx="20"/>
