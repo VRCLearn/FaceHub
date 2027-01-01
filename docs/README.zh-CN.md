@@ -1,14 +1,18 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner.png">
-    <img src="assets/banner.png" alt="FaceHub">
-  </picture>
+  <a href="https://github.com/VRCLearn/FaceHub"><img src="assets/icon.svg" width="84" alt="FaceHub"></a>
 </p>
 
 <p align="center">
   <a href="../README.md">English</a>&nbsp;·&nbsp;<a href="README.ja-JP.md">日本語</a>&nbsp;·&nbsp;<a href="README.ko-KR.md">한국어</a>&nbsp;·&nbsp;<strong>简体中文</strong>&nbsp;·&nbsp;<a href="README.zh-TW.md">繁體中文</a>
 </p>
+
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner.png">
+    <img src="assets/banner.png" width="100%" alt="FaceHub">
+  </picture>
+</h1>
 
 <p align="center">
   面向 VRChat Avatar 的非破坏式 NDMF 捏脸、表情制作、手势管理与原生面捕集成工具。
