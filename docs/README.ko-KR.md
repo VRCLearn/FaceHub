@@ -1,12 +1,14 @@
 <p align="center">
-  <a href="https://github.com/VRCLearn/FaceHub"><img src="assets/icon.svg" width="84" alt="FaceHub"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner.png">
+    <img src="assets/banner.png" alt="FaceHub">
+  </picture>
 </p>
 
 <p align="center">
   <a href="../README.md">English</a>&nbsp;·&nbsp;<a href="README.ja-JP.md">日本語</a>&nbsp;·&nbsp;<strong>한국어</strong>&nbsp;·&nbsp;<a href="README.zh-CN.md">简体中文</a>&nbsp;·&nbsp;<a href="README.zh-TW.md">繁體中文</a>
 </p>
-
-<h1 align="center">FaceHub</h1>
 
 <p align="center">
   NDMF 기반 VRChat 아바타용 비파괴 얼굴 커스터마이징, 표정 제작, 제스처 관리 및 네이티브 페이셜 트래킹 연동 도구.

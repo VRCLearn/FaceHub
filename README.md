@@ -1,12 +1,14 @@
 <p align="center">
-  <a href="https://github.com/VRCLearn/FaceHub"><img src="docs/assets/icon.svg" width="84" alt="FaceHub"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/banner.png">
+    <img src="docs/assets/banner.png" alt="FaceHub">
+  </picture>
 </p>
 
 <p align="center">
   <strong>English</strong>&nbsp;·&nbsp;<a href="docs/README.ja-JP.md">日本語</a>&nbsp;·&nbsp;<a href="docs/README.ko-KR.md">한국어</a>&nbsp;·&nbsp;<a href="docs/README.zh-CN.md">简体中文</a>&nbsp;·&nbsp;<a href="docs/README.zh-TW.md">繁體中文</a>
 </p>
-
-<h1 align="center">FaceHub</h1>
 
 <p align="center">
   Non-destructive facial sculpting, expression authoring, gesture management and native face tracking integration for VRChat avatars via NDMF.
